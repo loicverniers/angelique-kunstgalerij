@@ -1,0 +1,80 @@
+﻿<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Angelique kunstgalerij: een gecureerde online collectie schilderijen.">
+    <title>Angelique | Kunstgalerij</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Hoofdnavigatie">
+      <a class="brand" href="#top" aria-label="Angelique home">Angelique</a>
+      <nav>
+        <a href="#viewing">Viewing</a>
+        <a href="#collectie">Collectie</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-label="Angelique kunstgalerij">
+        <div class="flow-field" id="heroOrbit" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <h1>Angelique</h1>
+          <a class="quiet-button" href="#collectie">Collectie</a>
+        </div>
+      </section>
+
+      <section id="viewing" class="viewing">
+        <div class="sticky-intro">
+          <p class="section-kicker">Viewing</p>
+          <h2>Kleur in beweging.</h2>
+        </div>
+        <div class="flow-strip" id="flowStrip"></div>
+      </section>
+
+      <section class="featured" aria-labelledby="featured-title">
+        <div class="section-line">
+          <p class="section-kicker">Selectie</p>
+          <h2 id="featured-title">Uitgelicht</h2>
+        </div>
+        <div class="featured-rail" id="featuredRail"></div>
+      </section>
+
+      <section id="collectie" class="collection" aria-labelledby="collection-title">
+        <div class="section-line">
+          <p class="section-kicker">Collectie</p>
+          <h2 id="collection-title">Alle schilderijen</h2>
+        </div>
+        <div class="gallery" id="gallery"></div>
+      </section>
+
+      <section id="contact" class="contact">
+        <p class="section-kicker">Atelier</p>
+        <h2>Contact</h2>
+        <a class="quiet-button" href="mailto:hello@angelique-art.nl">Contact opnemen</a>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="icon-button close" type="button" aria-label="Sluiten" data-close>&times;</button>
+      <button class="icon-button prev" type="button" aria-label="Vorig werk" data-prev>&lsaquo;</button>
+      <figure>
+        <img id="lightboxImage" alt="">
+        <figcaption>
+          <span id="lightboxTitle"></span>
+          <small id="lightboxCount"></small>
+        </figcaption>
+      </figure>
+      <button class="icon-button next" type="button" aria-label="Volgend werk" data-next>&rsaquo;</button>
+    </div>
+
+    <script src="assets/paintings.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+

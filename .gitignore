@@ -1,0 +1,11 @@
+dist/
+scripts/
+assets/artwork/
+assets/contact-sheet.jpg
+assets/crop-contact-sheet.jpg
+assets/grid-contact-sheet.jpg
+assets/manifest.json
+assets/paintings.json
+assets/virtual-gallery.jpg
+assets/site-preview*.png
+*.zip
